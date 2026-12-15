@@ -1,5 +1,5 @@
 {% set name = "general_robotics_toolbox" %}
-{% set version = "0.7.3" %}
+{% set version = "0.7.4" %}
 
 package:
   name: {{ name }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/rpiRobotics/rpi_general_robotics_toolbox_py/archive/refs/tags/{{ version }}.tar.gz
-  sha256: 25921bd38ff2130478a6ee1f373a44adeb0da700611088cbbd656e0568b0a690
+  sha256: 0694d9d4d9dbe97acd76250ceeac896e5670fbaa0487715f9da26bc0923e829e
 
 build:
   number: 0
